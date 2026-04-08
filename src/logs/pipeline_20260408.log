@@ -1,0 +1,410 @@
+2026-04-08 16:31:05,092 | [NAME_WORD_0] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "4SI2IPI" | Status: Success
+2026-04-08 16:31:05,798 | [NAME_WORD_1] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "GERAORTICK MEKTA6 MICKID" | Status: Success
+2026-04-08 16:31:05,835 | [NAME_WORD_2] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "" | Status: Success
+2026-04-08 16:31:05,835 | [FIELD_NAME] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "4SI2IPI GERAORTICK MEKTA6 MICKID" | Status: Success
+2026-04-08 16:31:07,130 | [DOB_WORD_0] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "" | Status: Success
+2026-04-08 16:31:07,410 | [DOB_WORD_1] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "" | Status: Success
+2026-04-08 16:31:07,410 | [FIELD_DOB] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "[Needs Review] - Length too short" | Status: Success
+2026-04-08 16:31:08,873 | [ADDRESS_WORD_0] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "SAKKHAPATNAN" | Status: Success
+2026-04-08 16:31:09,075 | [ADDRESS_WORD_1] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "530 00L3" | Status: Success
+2026-04-08 16:31:09,486 | [ADDRESS_WORD_2] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "ANOHRAPRIAPES" | Status: Success
+2026-04-08 16:31:09,487 | [FIELD_ADDRESS] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "SAKKHAPATNAN 530 00L3 ANOHRAPRIAPES" | Status: Success
+2026-04-08 16:52:04,337 | [PAN] CNN: no | Confidence: 0.27 | OCR fallback: yes | Dictionary applied: no | Final: "NCOUNT OING FONN PART" | Status: Success
+2026-04-08 16:56:57,434 | [DOB] CNN: no | Confidence: 0.01 | OCR fallback: yes | Dictionary applied: no | Final: "FU MUTORETNCROMRJOR WLUCEMENTD KNJTN KE AUR WCE RNENFAR MTA" | Status: Success
+2026-04-08 16:56:57,436 | [PAN] CNN: no | Confidence: 0.27 | OCR fallback: yes | Dictionary applied: no | Final: "OPANING FONN PART" | Status: Success
+2026-04-08 17:00:57,425 | [NAME_WORD_0] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "4SI2IPI" | Status: Success
+2026-04-08 17:00:57,884 | [NAME_WORD_1] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "GERAORTICK MEKTA6 MICKID" | Status: Success
+2026-04-08 17:00:57,921 | [NAME_WORD_2] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "" | Status: Success
+2026-04-08 17:00:57,923 | [FIELD_NAME] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "4SI2IPI GERAORTICK MEKTA6 MICKID" | Status: Success
+2026-04-08 17:00:59,212 | [DOB_WORD_0] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "" | Status: Success
+2026-04-08 17:00:59,478 | [DOB_WORD_1] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "" | Status: Success
+2026-04-08 17:00:59,478 | [FIELD_DOB] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "[Needs Review] - Length too short" | Status: Success
+2026-04-08 17:01:00,842 | [ADDRESS_WORD_0] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "SAKKHAPATNAN" | Status: Success
+2026-04-08 17:01:00,982 | [ADDRESS_WORD_1] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "530 00L3" | Status: Success
+2026-04-08 17:01:01,280 | [ADDRESS_WORD_2] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "ANOHRAPRIAPES" | Status: Success
+2026-04-08 17:01:01,280 | [FIELD_ADDRESS] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "SAKKHAPATNAN 530 00L3 ANOHRAPRIAPES" | Status: Success
+2026-04-08 17:05:14,150 | [NAME_WORD_0] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "GES TICK RIFVI B F B V" | Status: Success
+2026-04-08 17:05:14,233 | [NAME_WORD_1] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "" | Status: Success
+2026-04-08 17:05:14,236 | [FIELD_NAME] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "[Needs Review] - Invalid characters in name" | Status: Success
+2026-04-08 17:05:15,716 | [DOB_WORD_0] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "45 2 7 10 0 0
+WEE ETE
+LO HARINUMAELR" | Status: Success
+2026-04-08 17:05:16,030 | [DOB_WORD_1] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "TO" | Status: Success
+2026-04-08 17:05:16,031 | [FIELD_DOB] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "45 2 7 10 0 0
+WEE ETE
+LO HARINUMAELR TO" | Status: Success
+2026-04-08 17:05:17,223 | [ADDRESS_WORD_0] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "RIEEI" | Status: Success
+2026-04-08 17:05:17,382 | [ADDRESS_WORD_1] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "NPAR" | Status: Success
+2026-04-08 17:05:17,800 | [ADDRESS_WORD_2] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "3943 MAHARIAN PEDA" | Status: Success
+2026-04-08 17:05:17,849 | [ADDRESS_WORD_3] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "" | Status: Success
+2026-04-08 17:05:17,851 | [FIELD_ADDRESS] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "RIEEI NPAR 3943 MAHARIAN PEDA" | Status: Success
+2026-04-08 17:05:19,188 | [CITY_WORD_0] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "SESEREAEE" | Status: Success
+2026-04-08 17:05:19,450 | [CITY_WORD_1] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "PM 530 10 0" | Status: Success
+2026-04-08 17:05:19,451 | [FIELD_CITY] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "SESEREAEE PM 530 10 0" | Status: Success
+2026-04-08 17:05:20,744 | [PAN_WORD_0] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "3E" | Status: Success
+2026-04-08 17:05:21,007 | [PAN_WORD_1] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "GR" | Status: Success
+2026-04-08 17:05:21,008 | [FIELD_PAN] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "3E GR" | Status: Success
+2026-04-08 17:06:15,701 | [NAME_WORD_0] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "IDID" | Status: Success
+2026-04-08 17:06:15,786 | [NAME_WORD_1] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "" | Status: Success
+2026-04-08 17:06:15,796 | [FIELD_NAME] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "IDID" | Status: Success
+2026-04-08 17:06:17,316 | [DOB_WORD_0] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "TI GAEDE DEDVI TE" | Status: Success
+2026-04-08 17:06:17,664 | [DOB_WORD_1] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "" | Status: Success
+2026-04-08 17:06:17,665 | [FIELD_DOB] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "TI GAEDE DEDVI TE" | Status: Success
+2026-04-08 17:06:19,082 | [ADDRESS_WORD_0] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "D 441 P" | Status: Success
+2026-04-08 17:06:19,300 | [ADDRESS_WORD_1] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "0EDI" | Status: Success
+2026-04-08 17:06:19,475 | [ADDRESS_WORD_2] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "4440" | Status: Success
+2026-04-08 17:06:19,511 | [ADDRESS_WORD_3] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "" | Status: Success
+2026-04-08 17:06:19,513 | [FIELD_ADDRESS] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "D 441 P 0EDI 4440" | Status: Success
+2026-04-08 17:06:20,778 | [CITY_WORD_0] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "" | Status: Success
+2026-04-08 17:06:21,040 | [CITY_WORD_1] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "" | Status: Success
+2026-04-08 17:06:21,041 | [FIELD_CITY] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "[Needs Review] - Length too short" | Status: Success
+2026-04-08 17:06:22,285 | [PAN_WORD_0] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "OLEN" | Status: Success
+2026-04-08 17:06:22,529 | [PAN_WORD_1] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "EC" | Status: Success
+2026-04-08 17:06:22,530 | [FIELD_PAN] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "OLEN EC" | Status: Success
+2026-04-08 17:07:32,007 | [NAME_WORD_0] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "GES TICK RIFVI B F B V" | Status: Success
+2026-04-08 17:07:32,082 | [NAME_WORD_1] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "" | Status: Success
+2026-04-08 17:07:32,088 | [FIELD_NAME] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "[Needs Review] - Invalid characters in name" | Status: Success
+2026-04-08 17:07:33,426 | [DOB_WORD_0] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "45 2 7 10 0 0
+WEE ETE
+LO HARINUMAELR" | Status: Success
+2026-04-08 17:07:33,722 | [DOB_WORD_1] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "TO" | Status: Success
+2026-04-08 17:07:33,723 | [FIELD_DOB] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "45 2 7 10 0 0
+WEE ETE
+LO HARINUMAELR TO" | Status: Success
+2026-04-08 17:07:34,875 | [ADDRESS_WORD_0] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "RIEEI" | Status: Success
+2026-04-08 17:07:34,983 | [ADDRESS_WORD_1] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "NPAR" | Status: Success
+2026-04-08 17:07:35,351 | [ADDRESS_WORD_2] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "3943 MAHARIAN PEDA" | Status: Success
+2026-04-08 17:07:35,383 | [ADDRESS_WORD_3] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "" | Status: Success
+2026-04-08 17:07:35,386 | [FIELD_ADDRESS] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "RIEEI NPAR 3943 MAHARIAN PEDA" | Status: Success
+2026-04-08 17:07:36,730 | [CITY_WORD_0] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "SESEREAEE" | Status: Success
+2026-04-08 17:07:37,018 | [CITY_WORD_1] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "PM 530 10 0" | Status: Success
+2026-04-08 17:07:37,018 | [FIELD_CITY] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "SESEREAEE PM 530 10 0" | Status: Success
+2026-04-08 17:07:38,355 | [PAN_WORD_0] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "3E" | Status: Success
+2026-04-08 17:07:38,657 | [PAN_WORD_1] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "GR" | Status: Success
+2026-04-08 17:07:38,658 | [FIELD_PAN] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "3E GR" | Status: Success
+2026-04-08 17:08:28,363 | [NAME_WORD_0] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "GES TICK RIFVI B F B V" | Status: Success
+2026-04-08 17:08:28,423 | [NAME_WORD_1] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "" | Status: Success
+2026-04-08 17:08:28,424 | [FIELD_NAME] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "GES TICK RIFVI B F B V" | Status: Success
+2026-04-08 17:08:29,796 | [DOB_WORD_0] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "45 2 7 10 0 0
+WEE ETE
+LO HARINUMAELR" | Status: Success
+2026-04-08 17:08:30,088 | [DOB_WORD_1] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "TO" | Status: Success
+2026-04-08 17:08:30,089 | [FIELD_DOB] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "45 2 7 10 0 0
+WEE ETE
+LO HARINUMAELR TO" | Status: Success
+2026-04-08 17:08:31,241 | [ADDRESS_WORD_0] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "RIEEI" | Status: Success
+2026-04-08 17:08:31,339 | [ADDRESS_WORD_1] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "NPAR" | Status: Success
+2026-04-08 17:08:31,626 | [ADDRESS_WORD_2] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "3943 MAHARIAN PEDA" | Status: Success
+2026-04-08 17:08:31,662 | [ADDRESS_WORD_3] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "" | Status: Success
+2026-04-08 17:08:31,663 | [FIELD_ADDRESS] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "RIEEI NPAR 3943 MAHARIAN PEDA" | Status: Success
+2026-04-08 17:08:32,958 | [CITY_WORD_0] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "SESEREAEE" | Status: Success
+2026-04-08 17:08:33,250 | [CITY_WORD_1] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "PM 530 10 0" | Status: Success
+2026-04-08 17:08:33,251 | [FIELD_CITY] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "SESEREAEE PM 530 10 0" | Status: Success
+2026-04-08 17:08:34,506 | [PAN_WORD_0] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "3E" | Status: Success
+2026-04-08 17:08:34,741 | [PAN_WORD_1] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "GR" | Status: Success
+2026-04-08 17:08:34,742 | [FIELD_PAN] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "3E GR" | Status: Success
+2026-04-08 17:13:09,698 | [NAME_WORD_0] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "IT ACCOUNTS FANT ICIF SHEETAND ERMS  CONDITONSTO V IKIUO" | Status: Success
+2026-04-08 17:13:10,242 | [NAME_WORD_1] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "CO BE TAKEN FOR EACH CUSTOMERI BRANCH CODE" | Status: Success
+2026-04-08 17:13:10,277 | [NAME_WORD_2] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "" | Status: Success
+2026-04-08 17:13:10,321 | [NAME_WORD_3] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "" | Status: Success
+2026-04-08 17:13:10,455 | [NAME_WORD_4] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "" | Status: Success
+2026-04-08 17:13:10,529 | [NAME_WORD_5] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "" | Status: Success
+2026-04-08 17:13:10,595 | [NAME_WORD_6] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "" | Status: Success
+2026-04-08 17:13:10,595 | [FIELD_NAME] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "IT ACCOUNTS FANT ICIF SHEETAND ERMS  CONDITONSTO V IKIUO CO BE TAKEN FOR EACH CUSTOMERI BRANCH CODE" | Status: Success
+2026-04-08 17:13:11,937 | [DOB_WORD_0] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "" | Status: Success
+2026-04-08 17:13:12,237 | [DOB_WORD_1] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "ARE EA" | Status: Success
+2026-04-08 17:13:12,590 | [DOB_WORD_2] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "LEASE FILL UP IN BLOCK LETTERS ONLY AND I AI" | Status: Success
+2026-04-08 17:13:12,591 | [FIELD_DOB] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "ARE EA LEASE FILL UP IN BLOCK LETTERS ONLY AND I AI" | Status: Success
+2026-04-08 17:13:13,756 | [ADDRESS_WORD_0] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "" | Status: Success
+2026-04-08 17:13:13,801 | [ADDRESS_WORD_1] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "" | Status: Success
+2026-04-08 17:13:13,872 | [ADDRESS_WORD_2] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "" | Status: Success
+2026-04-08 17:13:13,931 | [ADDRESS_WORD_3] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "" | Status: Success
+2026-04-08 17:13:14,360 | [ADDRESS_WORD_4] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "APPLICATION TYPE NEW" | Status: Success
+2026-04-08 17:13:14,475 | [ADDRESS_WORD_5] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "UPDATE" | Status: Success
+2026-04-08 17:13:14,503 | [ADDRESS_WORD_6] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "" | Status: Success
+2026-04-08 17:13:14,534 | [ADDRESS_WORD_7] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "" | Status: Success
+2026-04-08 17:13:14,562 | [ADDRESS_WORD_8] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "" | Status: Success
+2026-04-08 17:13:14,649 | [ADDRESS_WORD_9] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "" | Status: Success
+2026-04-08 17:13:14,679 | [ADDRESS_WORD_10] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "" | Status: Success
+2026-04-08 17:13:14,708 | [ADDRESS_WORD_11] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "" | Status: Success
+2026-04-08 17:13:14,768 | [ADDRESS_WORD_12] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "" | Status: Success
+2026-04-08 17:13:14,769 | [FIELD_ADDRESS] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "APPLICATION TYPE NEW UPDATE" | Status: Success
+2026-04-08 17:13:16,204 | [CITY_WORD_0] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "A
+ LINO AN" | Status: Success
+2026-04-08 17:13:16,455 | [CITY_WORD_1] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "A EE A" | Status: Success
+2026-04-08 17:13:16,455 | [FIELD_CITY] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "A
+ LINO AN A EE A" | Status: Success
+2026-04-08 17:13:17,860 | [PAN_WORD_0] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "" | Status: Success
+2026-04-08 17:13:18,151 | [PAN_WORD_1] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "" | Status: Success
+2026-04-08 17:13:18,152 | [FIELD_PAN] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "[Needs Review] - Length too short" | Status: Success
+2026-04-08 17:36:46,713 | [BANK_NAME_WORD_0] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "0 URNA EE AE
+STATE BANK OF INDIA" | Status: Success
+2026-04-08 17:36:47,027 | [BANK_NAME_WORD_1] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "OE VI OE EE MS" | Status: Success
+2026-04-08 17:36:47,027 | [FIELD_BANK_NAME] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "0 URNA EE AE
+STATE BANK OF INDIA OE VI OE EE MS" | Status: Success
+2026-04-08 17:36:48,413 | [DIST_WORD_0] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "0816PODABAICH
+PSTISIAUITA" | Status: Success
+2026-04-08 17:36:48,677 | [DIST_WORD_1] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "" | Status: Success
+2026-04-08 17:36:48,677 | [FIELD_DIST] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "0816PODABAICH
+PSTISIAUITA" | Status: Success
+2026-04-08 17:36:50,012 | [TEL_WORD_0] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "" | Status: Success
+2026-04-08 17:36:50,279 | [TEL_WORD_1] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "AL" | Status: Success
+2026-04-08 17:36:50,596 | [TEL_WORD_2] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "CODE  8" | Status: Success
+2026-04-08 17:36:50,596 | [FIELD_TEL] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "AL CODE  8" | Status: Success
+2026-04-08 17:36:51,954 | [IFSC_WORD_0] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "N0008136 SWIFT" | Status: Success
+2026-04-08 17:36:52,252 | [IFSC_WORD_1] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "SWIFT" | Status: Success
+2026-04-08 17:36:52,255 | [FIELD_IFSC] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "N0008136 SWIFT SWIFT" | Status: Success
+2026-04-08 17:36:53,593 | [DATE_WORD_0] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "BRA 3 5H
+DOD" | Status: Success
+2026-04-08 17:36:53,979 | [DATE_WORD_1] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "3 AA  FERY FE  VALID FOR 3 MONTHS ONL
+4 O9 2 O 2 2
+EM YOY CY" | Status: Success
+2026-04-08 17:36:53,979 | [FIELD_DATE] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "BRA 3 5H
+DOD 3 AA  FERY FE  VALID FOR 3 MONTHS ONL
+4 O9 2 O 2 2
+EM YOY CY" | Status: Success
+2026-04-08 17:36:55,381 | [PAY_NAME_WORD_0] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "" | Status: Success
+2026-04-08 17:36:55,625 | [PAY_NAME_WORD_1] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "" | Status: Success
+2026-04-08 17:36:55,883 | [PAY_NAME_WORD_2] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "" | Status: Success
+2026-04-08 17:36:56,205 | [PAY_NAME_WORD_3] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "20 EET I KATT" | Status: Success
+2026-04-08 17:36:56,205 | [FIELD_PAY_NAME] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "20 EET I KATT" | Status: Success
+2026-04-08 17:36:57,570 | [RUPEES_TEXT_WORD_0] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "4 RUP
+9 2" | Status: Success
+2026-04-08 17:36:57,813 | [RUPEES_TEXT_WORD_1] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "L" | Status: Success
+2026-04-08 17:36:58,076 | [RUPEES_TEXT_WORD_2] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "" | Status: Success
+2026-04-08 17:36:58,351 | [RUPEES_TEXT_WORD_3] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "Z" | Status: Success
+2026-04-08 17:36:58,595 | [RUPEES_TEXT_WORD_4] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "" | Status: Success
+2026-04-08 17:36:58,865 | [RUPEES_TEXT_WORD_5] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "RT" | Status: Success
+2026-04-08 17:36:59,137 | [RUPEES_TEXT_WORD_6] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "A" | Status: Success
+2026-04-08 17:36:59,415 | [RUPEES_TEXT_WORD_7] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "P" | Status: Success
+2026-04-08 17:36:59,718 | [RUPEES_TEXT_WORD_8] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "DO RP
+FET" | Status: Success
+2026-04-08 17:36:59,979 | [RUPEES_TEXT_WORD_9] CNN: yes | Confidence: 0.04 | OCR fallback: yes | Dictionary applied: no | Final: "" | Status: Success
+2026-04-08 17:36:59,983 | [FIELD_RUPEES_TEXT] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "4 RUP
+9 2 L  Z  RT A P DO RP
+FET" | Status: Success
+2026-04-08 17:37:01,377 | [RUPEES_NUM_WORD_0] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "4600" | Status: Success
+2026-04-08 17:37:01,377 | [FIELD_RUPEES_NUM] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "4600" | Status: Success
+2026-04-08 17:37:02,756 | [ACCOUNT_NO_WORD_0] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "SART TK ERE VALIC" | Status: Success
+2026-04-08 17:37:02,756 | [FIELD_ACCOUNT_NO] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "SART TK ERE VALIC" | Status: Success
+2026-04-08 17:40:18,572 | [BANK_NAME_WORD_0] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "OOMS
+STATE E" | Status: Success
+2026-04-08 17:40:18,861 | [BANK_NAME_WORD_1] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "" | Status: Success
+2026-04-08 17:40:19,231 | [BANK_NAME_WORD_2] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "08
+CE PS
+S DIS
+INDIA 70" | Status: Success
+2026-04-08 17:40:19,531 | [BANK_NAME_WORD_3] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "" | Status: Success
+2026-04-08 17:40:19,531 | [FIELD_BANK_NAME] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "OOMS
+STATE E  08
+CE PS
+S DIS
+INDIA 70" | Status: Success
+2026-04-08 17:40:20,928 | [DIST_WORD_0] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "" | Status: Success
+2026-04-08 17:40:21,234 | [DIST_WORD_1] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "3H
+ARIALAAAN" | Status: Success
+2026-04-08 17:40:21,234 | [FIELD_DIST] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "3H
+ARIALAAAN" | Status: Success
+2026-04-08 17:40:22,576 | [TEL_WORD_0] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "4" | Status: Success
+2026-04-08 17:40:22,946 | [TEL_WORD_1] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "" | Status: Success
+2026-04-08 17:40:23,301 | [TEL_WORD_2] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "SF AX" | Status: Success
+2026-04-08 17:40:23,301 | [FIELD_TEL] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "4  SF AX" | Status: Success
+2026-04-08 17:40:24,664 | [IFSC_WORD_0] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "IFS CODE  BIN0008136 SWIFT" | Status: Success
+2026-04-08 17:40:24,664 | [FIELD_IFSC] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "IFS CODE  BIN0008136 SWIFT" | Status: Success
+2026-04-08 17:40:26,047 | [DATE_WORD_0] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "ORA 3 OF
+DP D" | Status: Success
+2026-04-08 17:40:26,384 | [DATE_WORD_1] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "3 HAT  FER FE  VALID FOR 3 MONTHS ONLY
+4 O9 2 JO 2 2
+BIEMIAM" | Status: Success
+2026-04-08 17:40:26,384 | [FIELD_DATE] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "ORA 3 OF
+DP D 3 HAT  FER FE  VALID FOR 3 MONTHS ONLY
+4 O9 2 JO 2 2
+BIEMIAM" | Status: Success
+2026-04-08 17:40:27,713 | [PAY_NAME_WORD_0] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "5" | Status: Success
+2026-04-08 17:40:27,954 | [PAY_NAME_WORD_1] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "" | Status: Success
+2026-04-08 17:40:28,235 | [PAY_NAME_WORD_2] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "" | Status: Success
+2026-04-08 17:40:28,235 | [FIELD_PAY_NAME] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "[Needs Review] - Length too short" | Status: Success
+2026-04-08 17:40:29,531 | [RUPEES_TEXT_WORD_0] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "" | Status: Success
+2026-04-08 17:40:29,772 | [RUPEES_TEXT_WORD_1] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "" | Status: Success
+2026-04-08 17:40:30,036 | [RUPEES_TEXT_WORD_2] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "" | Status: Success
+2026-04-08 17:40:30,273 | [RUPEES_TEXT_WORD_3] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "P" | Status: Success
+2026-04-08 17:40:30,558 | [RUPEES_TEXT_WORD_4] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "3" | Status: Success
+2026-04-08 17:40:30,558 | [FIELD_RUPEES_TEXT] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "P 3" | Status: Success
+2026-04-08 17:40:31,923 | [RUPEES_NUM_WORD_0] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "GO
+ 460 0" | Status: Success
+2026-04-08 17:40:32,216 | [RUPEES_NUM_WORD_1] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "AL" | Status: Success
+2026-04-08 17:40:32,216 | [FIELD_RUPEES_NUM] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "GO
+ 460 0 AL" | Status: Success
+2026-04-08 17:40:33,662 | [ACCOUNT_NO_WORD_0] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "3542696008" | Status: Success
+2026-04-08 17:40:33,662 | [FIELD_ACCOUNT_NO] CNN: yes | Confidence: 0.03 | OCR fallback: yes | Dictionary applied: no | Final: "3542696008" | Status: Success
+2026-04-08 17:43:05,091 | [FIELD_BANK_NAME] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "State Bank Of India." | Status: Success
+2026-04-08 17:43:05,851 | [FIELD_DIST] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "(0816)-PO-DABAICH
+PS:TISIAUTA
+IGUAL SLTANTRILAAR RAATIN," | Status: Success
+2026-04-08 17:43:06,670 | [FIELD_TEL] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "Tol: 6224 234175 Fax :" | Status: Success
+2026-04-08 17:43:07,416 | [FIELD_IFSC] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "“IFS Code : $BIN0008136 SWIFT :" | Status: Success
+2026-04-08 17:43:08,266 | [FIELD_DATE] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "Brat 3-961 & fore tha (AUD FOR] MONTHS OMY
+[1 ]4[o|9 [2 fo [2 (2)
+PepeMoM YY Y¥ -¥" | Status: Success
+2026-04-08 17:43:09,013 | [FIELD_PAY_NAME] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "[Needs Review] - Length too short" | Status: Success
+2026-04-08 17:43:09,830 | [FIELD_RUPEES_TEXT] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "[Needs Review] - Length too short" | Status: Success
+2026-04-08 17:43:10,542 | [FIELD_RUPEES_NUM] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "GO
+| 46-0 0/-" | Status: Success
+2026-04-08 17:43:11,266 | [FIELD_ACCOUNT_NO] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "3542696008" | Status: Success
+2026-04-08 17:44:03,602 | [FIELD_BANK_NAME] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "(08 HRiy *cc &35 DIS State Bank Of India" | Status: Success
+2026-04-08 17:44:05,238 | [FIELD_DIST] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "(08130)-Po-DABAICH PS-TISIAUTA nistaishaAikap Aaa" | Status: Success
+2026-04-08 17:44:06,605 | [FIELD_TEL] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "Dio'Homecidiat Tol 6224 234175 Fax" | Status: Success
+2026-04-08 17:44:07,500 | [FIELD_IFSC] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "IFS Codo SBIN0008136 swift :" | Status: Success
+2026-04-08 17:44:09,015 | [FIELD_DATE] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "Fa TH # @r Q /VAUD For ] Vontks OML y 0 2 2 D D M M" | Status: Success
+2026-04-08 17:44:10,031 | [FIELD_PAY_NAME] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "Mamie kwmaA" | Status: Success
+2026-04-08 17:44:11,358 | [FIELD_RUPEES_TEXT] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "Foua Touua 4AQuspeu" | Status: Success
+2026-04-08 17:44:12,133 | [FIELD_RUPEES_NUM] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "40 0 0" | Status: Success
+2026-04-08 17:44:12,851 | [FIELD_ACCOUNT_NO] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "354269" | Status: Success
+2026-04-08 17:45:25,156 | [FIELD_BANK_NAME] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "(08 HRiy *cc &35 DIS State Bank Of India" | Status: Success
+2026-04-08 17:45:26,861 | [FIELD_DIST] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "(08130)-Po-DABAICH PS-TISIAUTA nistaishaAikap Aaa" | Status: Success
+2026-04-08 17:45:28,506 | [FIELD_TEL] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "Dio'Homecidiat Tol 6224 234175 Fax" | Status: Success
+2026-04-08 17:45:29,470 | [FIELD_IFSC] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "IFS Codo SBIN0008136 swift :" | Status: Success
+2026-04-08 17:45:31,188 | [FIELD_DATE] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "Fa TH # @r Q /VAUD For ] Vontks OML y 0 2 2 D D M M" | Status: Success
+2026-04-08 17:45:32,210 | [FIELD_PAY_NAME] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "Mamie kwmaA" | Status: Success
+2026-04-08 17:45:33,586 | [FIELD_RUPEES_TEXT] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "Foua Touua 4AQuspeu" | Status: Success
+2026-04-08 17:45:34,346 | [FIELD_RUPEES_NUM] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "40 0 0" | Status: Success
+2026-04-08 17:45:35,081 | [FIELD_ACCOUNT_NO] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "354269" | Status: Success
+2026-04-08 17:46:19,181 | [FIELD_BANK_NAME] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "STATE BANK OF INDIA" | Status: Success
+2026-04-08 17:46:20,604 | [FIELD_DIST] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "08130PODABAICH PSTISIAUTA NISTAISHAAIKAP AAA" | Status: Success
+2026-04-08 17:46:22,018 | [FIELD_TEL] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "6224 234175" | Status: Success
+2026-04-08 17:46:22,891 | [FIELD_IFSC] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "SBIN0008136" | Status: Success
+2026-04-08 17:46:24,483 | [FIELD_DATE] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "FA TH  R Q VAUD FOR  VONTKS OML Y 0 2 2 D D M M" | Status: Success
+2026-04-08 17:46:25,556 | [FIELD_PAY_NAME] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "MAMIE KWMAA" | Status: Success
+2026-04-08 17:46:27,475 | [FIELD_RUPEES_TEXT] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "FOUA TOUUA 4AQUSPEU" | Status: Success
+2026-04-08 17:46:28,239 | [FIELD_RUPEES_NUM] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "4000" | Status: Success
+2026-04-08 17:46:28,938 | [FIELD_ACCOUNT_NO] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "354269" | Status: Success
+2026-04-08 17:50:52,824 | [FIELD_BANK_NAME] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "STATE BANK OF INDIA" | Status: Success
+2026-04-08 17:50:53,700 | [FIELD_DIST] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "DIST: VAISHALI, BIHAR 813110" | Status: Success
+2026-04-08 17:50:55,283 | [FIELD_TEL] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "6224 234175" | Status: Success
+2026-04-08 17:50:56,170 | [FIELD_IFSC] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "SBIN0008136" | Status: Success
+2026-04-08 17:50:56,991 | [FIELD_DATE] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "[Needs Review] - Length too short" | Status: Success
+2026-04-08 17:50:57,988 | [FIELD_PAY_NAME] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "MAMIE KWMAA" | Status: Success
+2026-04-08 17:50:59,307 | [FIELD_RUPEES_TEXT] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "FOUA TOUUA 4AQUSPEU" | Status: Success
+2026-04-08 17:51:00,088 | [FIELD_RUPEES_NUM] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "4000" | Status: Success
+2026-04-08 17:51:00,777 | [FIELD_ACCOUNT_NO] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "354269" | Status: Success
+2026-04-08 17:51:44,437 | [FIELD_BANK_NAME] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "STATE BANK OF INDIA" | Status: Success
+2026-04-08 17:51:45,248 | [FIELD_DIST] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "DIST: VAISHALI, BIHAR 813110" | Status: Success
+2026-04-08 17:51:46,762 | [FIELD_TEL] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "6224 234175" | Status: Success
+2026-04-08 17:51:47,754 | [FIELD_IFSC] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "SBIN0008136" | Status: Success
+2026-04-08 17:51:49,345 | [FIELD_DATE] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "[Needs Review] - Length too short" | Status: Success
+2026-04-08 17:51:50,375 | [FIELD_PAY_NAME] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "MAMIE KWMAA" | Status: Success
+2026-04-08 17:51:51,704 | [FIELD_RUPEES_TEXT] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "FOUA TOUUA 4AQUSPEU" | Status: Success
+2026-04-08 17:51:52,437 | [FIELD_RUPEES_NUM] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "4000" | Status: Success
+2026-04-08 17:51:53,161 | [FIELD_ACCOUNT_NO] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "354269" | Status: Success
+2026-04-08 17:52:36,616 | [FIELD_BANK_NAME] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "STATE BANK OF INDIA" | Status: Success
+2026-04-08 17:52:37,455 | [FIELD_DIST] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "DIST: VAISHALI, BIHAR 813110" | Status: Success
+2026-04-08 17:52:38,795 | [FIELD_TEL] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "6224 234175" | Status: Success
+2026-04-08 17:52:39,700 | [FIELD_IFSC] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "SBIN0008136" | Status: Success
+2026-04-08 17:52:41,027 | [FIELD_DATE] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "[Needs Review] - Length too short" | Status: Success
+2026-04-08 17:52:42,000 | [FIELD_PAY_NAME] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "MAMIE KWMAA" | Status: Success
+2026-04-08 17:52:43,306 | [FIELD_RUPEES_TEXT] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "FOUA TOUUA 4AQUSPEU" | Status: Success
+2026-04-08 17:52:44,083 | [FIELD_RUPEES_NUM] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "4000" | Status: Success
+2026-04-08 17:52:44,785 | [FIELD_ACCOUNT_NO] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "354269" | Status: Success
+2026-04-08 17:55:03,088 | [FIELD_BANK_NAME] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "STATE BANK OF INDIA" | Status: Success
+2026-04-08 17:55:03,981 | [FIELD_DIST] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "DIST: VAISHALI, BIHAR 813110" | Status: Success
+2026-04-08 17:55:05,527 | [FIELD_TEL] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "6224 234175" | Status: Success
+2026-04-08 17:55:06,468 | [FIELD_IFSC] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "SBIN0008136" | Status: Success
+2026-04-08 17:55:07,511 | [FIELD_DATE] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "36 / 31 / 4922" | Status: Success
+2026-04-08 17:55:08,677 | [FIELD_PAY_NAME] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "MAMIE KWMAA" | Status: Success
+2026-04-08 17:55:10,027 | [FIELD_RUPEES_TEXT] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "FOUA TOUUA 4AQUSPEU" | Status: Success
+2026-04-08 17:55:10,766 | [FIELD_RUPEES_NUM] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "4000" | Status: Success
+2026-04-08 17:55:11,443 | [FIELD_ACCOUNT_NO] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "354269" | Status: Success
+2026-04-08 18:03:02,154 | [FIELD_BANK_NAME] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "STATE BANK OF INDIA" | Status: Success
+2026-04-08 18:03:02,896 | [FIELD_DIST] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "VAISHALI, BIHAR 813110" | Status: Success
+2026-04-08 18:03:04,066 | [FIELD_TEL] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "6224 234175" | Status: Success
+2026-04-08 18:03:04,850 | [FIELD_IFSC] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "SBIN0008136" | Status: Success
+2026-04-08 18:03:05,683 | [FIELD_DATE] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "36 / 31 / 4922" | Status: Success
+2026-04-08 18:03:06,568 | [FIELD_PAY_NAME] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "MAMIE KWMAA" | Status: Success
+2026-04-08 18:03:07,638 | [FIELD_RUPEES_TEXT] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "FOUA TOUUA 4AQUSPEU" | Status: Success
+2026-04-08 18:03:08,314 | [FIELD_RUPEES_NUM] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "4000" | Status: Success
+2026-04-08 18:03:08,954 | [FIELD_ACCOUNT_NO] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "354269" | Status: Success
+2026-04-08 18:21:49,741 | [FIELD_BANK_NAME] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "STATE BANK OF INDIA" | Status: Success
+2026-04-08 18:21:50,504 | [FIELD_DIST] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "VAISHALI, BIHAR 813110" | Status: Success
+2026-04-08 18:21:51,690 | [FIELD_TEL] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "6224 234175" | Status: Success
+2026-04-08 18:21:52,515 | [FIELD_IFSC] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "SBIN0008136" | Status: Success
+2026-04-08 18:21:53,448 | [FIELD_DATE] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "36 / 31 / 4922" | Status: Success
+2026-04-08 18:21:54,001 | [FIELD_PAY_NAME] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "T" | Status: Success
+2026-04-08 18:21:54,540 | [FIELD_RUPEES_TEXT] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "T" | Status: Success
+2026-04-08 18:21:55,225 | [FIELD_RUPEES_NUM] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "4000" | Status: Success
+2026-04-08 18:21:55,874 | [FIELD_ACCOUNT_NO] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "354269" | Status: Success
+2026-04-08 18:22:45,012 | [FIELD_BANK_NAME] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "STATE BANK OF INDIA" | Status: Success
+2026-04-08 18:22:45,750 | [FIELD_DIST] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "VAISHALI, BIHAR 813110" | Status: Success
+2026-04-08 18:22:46,915 | [FIELD_TEL] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "6224 234175" | Status: Success
+2026-04-08 18:22:47,704 | [FIELD_IFSC] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "SBIN0008136" | Status: Success
+2026-04-08 18:22:48,483 | [FIELD_DATE] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "36 / 31 / 4922" | Status: Success
+2026-04-08 18:22:49,033 | [FIELD_PAY_NAME] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "T" | Status: Success
+2026-04-08 18:22:49,588 | [FIELD_RUPEES_TEXT] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "T" | Status: Success
+2026-04-08 18:22:50,283 | [FIELD_RUPEES_NUM] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "4000" | Status: Success
+2026-04-08 18:22:50,948 | [FIELD_ACCOUNT_NO] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "354269" | Status: Success
+2026-04-08 18:45:27,890 | [FIELD_BANK_NAME] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "STATE BANK OF INDIA" | Status: Success
+2026-04-08 18:45:29,273 | [FIELD_ACCOUNT_NO] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "37" | Status: Success
+2026-04-08 18:45:29,860 | [FIELD_PAY_NAME] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "T" | Status: Success
+2026-04-08 18:45:30,713 | [FIELD_TEL] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "CLLADOQAO" | Status: Success
+2026-04-08 18:45:31,454 | [FIELD_AMOUNT] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "" | Status: Success
+2026-04-08 18:45:32,029 | [FIELD_RUPEES_IN_WORDS] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "T" | Status: Success
+2026-04-08 18:47:20,855 | [FIELD_BANK_NAME] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "STATE BANK OF INDIA" | Status: Success
+2026-04-08 18:47:22,279 | [FIELD_ACCOUNT_NO] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "37" | Status: Success
+2026-04-08 18:47:22,838 | [FIELD_PAY_NAME] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "T" | Status: Success
+2026-04-08 18:47:23,647 | [FIELD_TEL] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "CLLADOQAO" | Status: Success
+2026-04-08 18:47:24,350 | [FIELD_AMOUNT] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "" | Status: Success
+2026-04-08 18:47:24,897 | [FIELD_RUPEES_IN_WORDS] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "T" | Status: Success
+2026-04-08 18:50:19,817 | [FIELD_BANK_NAME] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "STATE BANK OF INDIA" | Status: Success
+2026-04-08 18:50:21,288 | [FIELD_ACCOUNT_NO] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "37" | Status: Success
+2026-04-08 18:50:22,666 | [FIELD_PAY_NAME] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "NLD RYA MSHXQ" | Status: Success
+2026-04-08 18:50:23,500 | [FIELD_TEL] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "CLLADOQAO" | Status: Success
+2026-04-08 18:50:24,246 | [FIELD_AMOUNT] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "" | Status: Success
+2026-04-08 18:50:24,970 | [FIELD_RUPEES_IN_WORDS] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "" | Status: Success
+2026-04-08 19:16:02,919 | [FIELD_BANK_NAME] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "STATE BANK OF INDIA" | Status: Success
+2026-04-08 19:16:04,000 | [FIELD_ACCOUNT_NO] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "LLLLSS ETTIIISTTT" | Status: Success
+2026-04-08 19:16:04,827 | [FIELD_PAY_NAME] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "RTE MSHXA" | Status: Success
+2026-04-08 19:16:05,718 | [FIELD_TEL] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "LALOAAOQAOO" | Status: Success
+2026-04-08 19:16:06,475 | [FIELD_AMOUNT] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "" | Status: Success
+2026-04-08 19:16:07,246 | [FIELD_RUPEES_IN_WORDS] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "S POUSME CH THOUSS RE" | Status: Success
+2026-04-08 19:23:22,750 | [FIELD_BANK_NAME] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "STATE BANK OF INDIA" | Status: Success
+2026-04-08 19:23:25,154 | [FIELD_ACCOUNT_NO] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "5010101001005051111501113717" | Status: Success
+2026-04-08 19:23:26,085 | [FIELD_PAY_NAME] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "RYA MSHXQ" | Status: Success
+2026-04-08 19:23:27,573 | [FIELD_TEL] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "C9LOA QO OAEO" | Status: Success
+2026-04-08 19:23:28,346 | [FIELD_AMOUNT] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "PA" | Status: Success
+2026-04-08 19:23:29,090 | [FIELD_RUPEES_IN_WORDS] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "RADI EE" | Status: Success
+2026-04-08 19:24:41,941 | [FIELD_BANK_NAME] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "STATE BANK OF INDIA" | Status: Success
+2026-04-08 19:24:43,157 | [FIELD_ACCOUNT_NO] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "" | Status: Success
+2026-04-08 19:24:44,001 | [FIELD_PAY_NAME] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "RYA MSHXQ" | Status: Success
+2026-04-08 19:24:45,254 | [FIELD_TEL] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "" | Status: Success
+2026-04-08 19:24:46,016 | [FIELD_AMOUNT] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "" | Status: Success
+2026-04-08 19:24:46,787 | [FIELD_RUPEES_IN_WORDS] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "EES IN WORDS ESA FOS" | Status: Success
+2026-04-08 19:26:19,216 | [FIELD_BANK_NAME] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "STATE BANK OF INDIA" | Status: Success
+2026-04-08 19:27:55,793 | [FIELD_BANK_NAME] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "STATE BANK OF INDIA" | Status: Success
+2026-04-08 19:27:56,585 | [FIELD_ACCOUNT_NO] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "16" | Status: Success
+2026-04-08 19:27:58,027 | [FIELD_PAY_NAME] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "LCLLLELAZ MSHXQ RYY9" | Status: Success
+2026-04-08 19:27:58,779 | [FIELD_TEL] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "6800" | Status: Success
+2026-04-08 19:27:59,507 | [FIELD_AMOUNT] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "" | Status: Success
+2026-04-08 19:28:00,263 | [FIELD_RUPEES_IN_WORDS] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "" | Status: Success
+2026-04-08 19:28:51,038 | [FIELD_BANK_NAME] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "STATE BANK OF INDIA" | Status: Success
+2026-04-08 19:28:51,758 | [FIELD_ACCOUNT_NO] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "" | Status: Success
+2026-04-08 19:28:53,123 | [FIELD_PAY_NAME] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "LCLLLELAZ MSHXQ RYY9" | Status: Success
+2026-04-08 19:28:53,823 | [FIELD_TEL] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "" | Status: Success
+2026-04-08 19:28:54,583 | [FIELD_AMOUNT] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "" | Status: Success
+2026-04-08 19:28:55,396 | [FIELD_RUPEES_IN_WORDS] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "" | Status: Success
+2026-04-08 19:32:53,943 | [FIELD_BANK_NAME] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "STATE BANK OF INDIA" | Status: Success
+2026-04-08 19:32:54,647 | [FIELD_ACCOUNT_NO] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "" | Status: Success
+2026-04-08 19:32:56,046 | [FIELD_PAY_NAME] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "LCLLLELAZ MSHXQ RYY9" | Status: Success
+2026-04-08 19:32:56,801 | [FIELD_TEL] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "" | Status: Success
+2026-04-08 19:32:57,515 | [FIELD_AMOUNT] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "" | Status: Success
+2026-04-08 19:32:58,237 | [FIELD_RUPEES_IN_WORDS] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "" | Status: Success
+2026-04-08 19:56:21,449 | [FIELD_BANK_NAME] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "DEPOSITATTT PAY IN SLIPRT UTTA" | Status: Success
+2026-04-08 19:56:22,264 | [FIELD_ACCOUNT_NO] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "82000" | Status: Success
+2026-04-08 19:56:23,683 | [FIELD_PAY_NAME] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "LIELIZOLRLDTL ONCNE" | Status: Success
+2026-04-08 19:56:24,434 | [FIELD_TEL] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "" | Status: Success
+2026-04-08 19:56:25,174 | [FIELD_AMOUNT] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "17" | Status: Success
+2026-04-08 19:56:26,375 | [FIELD_RUPEES_IN_WORDS] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "WORDS FOUATHEEH HHAUSGN IEO" | Status: Success
+2026-04-08 20:53:01,650 | [FIELD_BANK_NAME] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "DEPOSITATTT PAY IN SLIPRT UTTA" | Status: Success
+2026-04-08 20:53:02,362 | [FIELD_ACCOUNT_NO] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "0" | Status: Success
+2026-04-08 20:53:03,681 | [FIELD_PAY_NAME] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "LIELIZOLRLDTL ONCNE" | Status: Success
+2026-04-08 20:53:04,411 | [FIELD_TEL] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "" | Status: Success
+2026-04-08 20:53:05,098 | [FIELD_AMOUNT] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "17" | Status: Success
+2026-04-08 20:53:06,200 | [FIELD_RUPEES_IN_WORDS] CNN: yes | Confidence: 1.00 | OCR fallback: no | Dictionary applied: no | Final: "WORDS FOUATHEEH HHAUSGN IEO" | Status: Success

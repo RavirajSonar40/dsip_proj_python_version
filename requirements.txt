@@ -1,0 +1,8 @@
+opencv-python
+numpy
+torch
+torchvision
+pytesseract
+easyocr
+rapidfuzz
+Pillow
